@@ -1,0 +1,7 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: '>=4.1.0'
+  # Cardputer-ADV ES8311 codec. The launcher uses no audio, but board_cardputer_adv
+  # (the ADV board-support component) lists esp_codec_dev as a required dependency.
+  espressif/esp_codec_dev: ^1.5.9
