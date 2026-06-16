@@ -46,7 +46,11 @@ static void draw_menu(int sel) {
     }
     M5.Display.setTextColor(TFT_DARKGREY, TFT_BLACK);
     M5.Display.println();
-    M5.Display.print(";/. move  ENT boot");
+    int hy = M5.Display.getCursorY();
+    M5.Display.fillTriangle(7, hy + 3, 1, hy + 13, 13, hy + 13, TFT_DARKGREY);    // up arrow
+    M5.Display.fillTriangle(25, hy + 13, 19, hy + 3, 31, hy + 3, TFT_DARKGREY);   // down arrow
+    M5.Display.setCursor(38, hy);
+    M5.Display.print("move  ENT=go");
 }
 
 static void boot_slot(int i) {
