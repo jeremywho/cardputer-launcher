@@ -21,6 +21,7 @@ struct AppSlot {
 static const AppSlot SLOTS[] = {
     {"FT8",  ESP_PARTITION_SUBTYPE_APP_OTA_0},
     {"WSPR", ESP_PARTITION_SUBTYPE_APP_OTA_1},
+    {"GPS",  ESP_PARTITION_SUBTYPE_APP_OTA_2},
 };
 static const int NUM_SLOTS = sizeof(SLOTS) / sizeof(SLOTS[0]);
 

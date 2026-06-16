@@ -1,5 +1,5 @@
 # ESP-IDF partition table — Cardputer launcher suite (8 MB flash)
-#   factory = launcher (this repo)   ota_0 = FT8 app   ota_1 = WSPR app
+#   factory = launcher   ota_0 = FT8   ota_1 = WSPR   ota_2 = gpschat (GPS/LoRa)
 #   nvs + storage are shared by all three so config (callsign/grid) can be common.
 # Build each app against THIS table so its image fits its slot and the offsets agree.
 # Name,     Type, SubType, Offset,  Size,    Flags
@@ -7,6 +7,7 @@ nvs,        data, nvs,     ,        0x6000,
 otadata,    data, ota,     ,        0x2000,
 phy_init,   data, phy,     ,        0x1000,
 factory,    app,  factory, ,        0x100000,
-ota_0,      app,  ota_0,   ,        0x280000,
-ota_1,      app,  ota_1,   ,        0x280000,
-storage,    data, spiffs,  ,        0x1A0000,
+ota_0,      app,  ota_0,   ,        0x200000,
+ota_1,      app,  ota_1,   ,        0x100000,
+ota_2,      app,  ota_2,   ,        0x1C0000,
+storage,    data, spiffs,  ,        0x200000,
