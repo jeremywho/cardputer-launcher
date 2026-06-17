@@ -3,3 +3,5 @@ managed_components/
 sdkconfig.old
 *.swp
 *.log
+# flash-image binaries ship as GitHub Release assets, not in the tree (see RELEASING.md)
+flash-image/*.bin
