@@ -1,4 +1,4 @@
-# CLAUDE.md — cardputer-launcher
+# AGENTS.md — cardputer-launcher
 
 Session/dev guide for *working on* this repo. See **[README.md](README.md)** for the user-facing
 overview and **[flash-image/README.md](flash-image/README.md)** for the flash map / provenance.
